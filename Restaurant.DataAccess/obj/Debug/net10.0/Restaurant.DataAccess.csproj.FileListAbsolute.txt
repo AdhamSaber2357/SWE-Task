@@ -1,0 +1,12 @@
+D:\Projects\SWE-Task\Restaurant.DataAccess\bin\Debug\net10.0\Restaurant.DataAccess.deps.json
+D:\Projects\SWE-Task\Restaurant.DataAccess\bin\Debug\net10.0\Restaurant.DataAccess.dll
+D:\Projects\SWE-Task\Restaurant.DataAccess\bin\Debug\net10.0\Restaurant.DataAccess.pdb
+D:\Projects\SWE-Task\Restaurant.DataAccess\obj\Debug\net10.0\Restaurant.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\SWE-Task\Restaurant.DataAccess\obj\Debug\net10.0\Restaurant.DataAccess.AssemblyInfoInputs.cache
+D:\Projects\SWE-Task\Restaurant.DataAccess\obj\Debug\net10.0\Restaurant.DataAccess.AssemblyInfo.cs
+D:\Projects\SWE-Task\Restaurant.DataAccess\obj\Debug\net10.0\Restaurant.DataAccess.csproj.CoreCompileInputs.cache
+D:\Projects\SWE-Task\Restaurant.DataAccess\obj\Debug\net10.0\Restaurant.DataAccess.dll
+D:\Projects\SWE-Task\Restaurant.DataAccess\obj\Debug\net10.0\refint\Restaurant.DataAccess.dll
+D:\Projects\SWE-Task\Restaurant.DataAccess\obj\Debug\net10.0\Restaurant.DataAccess.pdb
+D:\Projects\SWE-Task\Restaurant.DataAccess\obj\Debug\net10.0\ref\Restaurant.DataAccess.dll
+D:\Projects\SWE-Task\Restaurant.DataAccess\obj\Debug\net10.0\Restaura.764A05EE.Up2Date

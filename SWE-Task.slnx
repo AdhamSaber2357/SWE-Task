@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Restaurant.Api/Restaurant.Api.csproj" />
+  <Project Path="Restaurant.DataAccess/Restaurant.DataAccess.csproj" />
+  <Project Path="Restaurant.Services/Restaurant.Services.csproj" />
+  <Project Path="SWE-Task.DataAccess/Order.DataAccess.csproj" />
+  <Project Path="SWE-Task.Services/Order.Services.csproj" />
+  <Project Path="SWE-Task/Order.Api.csproj" />
+</Solution>

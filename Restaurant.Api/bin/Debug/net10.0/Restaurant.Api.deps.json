@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Restaurant.Api/1.0.0": {
+        "dependencies": {
+          "Restaurant.DataAccess": "1.0.0",
+          "Restaurant.Services": "1.0.0"
+        },
+        "runtime": {
+          "Restaurant.Api.dll": {}
+        }
+      },
+      "Restaurant.DataAccess/1.0.0": {
+        "runtime": {
+          "Restaurant.DataAccess.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Restaurant.Services/1.0.0": {
+        "dependencies": {
+          "Restaurant.DataAccess": "1.0.0"
+        },
+        "runtime": {
+          "Restaurant.Services.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Restaurant.Api/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Restaurant.DataAccess/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Restaurant.Services/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

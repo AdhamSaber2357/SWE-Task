@@ -1,0 +1,15 @@
+D:\Projects\SWE-Task\Restaurant.Services\bin\Debug\net10.0\Restaurant.Services.deps.json
+D:\Projects\SWE-Task\Restaurant.Services\bin\Debug\net10.0\Restaurant.Services.dll
+D:\Projects\SWE-Task\Restaurant.Services\bin\Debug\net10.0\Restaurant.Services.pdb
+D:\Projects\SWE-Task\Restaurant.Services\bin\Debug\net10.0\Restaurant.DataAccess.dll
+D:\Projects\SWE-Task\Restaurant.Services\bin\Debug\net10.0\Restaurant.DataAccess.pdb
+D:\Projects\SWE-Task\Restaurant.Services\obj\Debug\net10.0\Restaurant.Services.csproj.AssemblyReference.cache
+D:\Projects\SWE-Task\Restaurant.Services\obj\Debug\net10.0\Restaurant.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\SWE-Task\Restaurant.Services\obj\Debug\net10.0\Restaurant.Services.AssemblyInfoInputs.cache
+D:\Projects\SWE-Task\Restaurant.Services\obj\Debug\net10.0\Restaurant.Services.AssemblyInfo.cs
+D:\Projects\SWE-Task\Restaurant.Services\obj\Debug\net10.0\Restaurant.Services.csproj.CoreCompileInputs.cache
+D:\Projects\SWE-Task\Restaurant.Services\obj\Debug\net10.0\Restaura.F46F201E.Up2Date
+D:\Projects\SWE-Task\Restaurant.Services\obj\Debug\net10.0\Restaurant.Services.dll
+D:\Projects\SWE-Task\Restaurant.Services\obj\Debug\net10.0\refint\Restaurant.Services.dll
+D:\Projects\SWE-Task\Restaurant.Services\obj\Debug\net10.0\Restaurant.Services.pdb
+D:\Projects\SWE-Task\Restaurant.Services\obj\Debug\net10.0\ref\Restaurant.Services.dll

@@ -1,0 +1,15 @@
+D:\Projects\SWE-Task\SWE-Task.Services\bin\Debug\net10.0\SWE-Task.Services.deps.json
+D:\Projects\SWE-Task\SWE-Task.Services\bin\Debug\net10.0\SWE-Task.Services.dll
+D:\Projects\SWE-Task\SWE-Task.Services\bin\Debug\net10.0\SWE-Task.Services.pdb
+D:\Projects\SWE-Task\SWE-Task.Services\bin\Debug\net10.0\SWE-Task.DataAccess.dll
+D:\Projects\SWE-Task\SWE-Task.Services\bin\Debug\net10.0\SWE-Task.DataAccess.pdb
+D:\Projects\SWE-Task\SWE-Task.Services\obj\Debug\net10.0\SWE-Task.Services.csproj.AssemblyReference.cache
+D:\Projects\SWE-Task\SWE-Task.Services\obj\Debug\net10.0\SWE-Task.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\SWE-Task\SWE-Task.Services\obj\Debug\net10.0\SWE-Task.Services.AssemblyInfoInputs.cache
+D:\Projects\SWE-Task\SWE-Task.Services\obj\Debug\net10.0\SWE-Task.Services.AssemblyInfo.cs
+D:\Projects\SWE-Task\SWE-Task.Services\obj\Debug\net10.0\SWE-Task.Services.csproj.CoreCompileInputs.cache
+D:\Projects\SWE-Task\SWE-Task.Services\obj\Debug\net10.0\SWE-Task.BD4E76CC.Up2Date
+D:\Projects\SWE-Task\SWE-Task.Services\obj\Debug\net10.0\SWE-Task.Services.dll
+D:\Projects\SWE-Task\SWE-Task.Services\obj\Debug\net10.0\refint\SWE-Task.Services.dll
+D:\Projects\SWE-Task\SWE-Task.Services\obj\Debug\net10.0\SWE-Task.Services.pdb
+D:\Projects\SWE-Task\SWE-Task.Services\obj\Debug\net10.0\ref\SWE-Task.Services.dll

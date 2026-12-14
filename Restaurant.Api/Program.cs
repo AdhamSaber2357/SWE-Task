@@ -1,0 +1,11 @@
+using Restaurant.DataAccess.Interfaces;
+using Restaurant.DataAccess.Repositories;
+using Restaurant.Services.Interfaces;
+using Restaurant.Services.Services;
+var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddControllers();
+builder.Services.AddSingleton<IMenuRepository, InMemoryMenuRepository>();
+builder.Services.AddScoped<IMenuService, MenuService>();
+var app = builder.Build();
+app.MapControllers();
+app.Run();

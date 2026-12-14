@@ -1,0 +1,12 @@
+D:\Projects\SWE-Task\SWE-Task.DataAccess\bin\Debug\net10.0\SWE-Task.DataAccess.deps.json
+D:\Projects\SWE-Task\SWE-Task.DataAccess\bin\Debug\net10.0\SWE-Task.DataAccess.dll
+D:\Projects\SWE-Task\SWE-Task.DataAccess\bin\Debug\net10.0\SWE-Task.DataAccess.pdb
+D:\Projects\SWE-Task\SWE-Task.DataAccess\obj\Debug\net10.0\SWE-Task.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\SWE-Task\SWE-Task.DataAccess\obj\Debug\net10.0\SWE-Task.DataAccess.AssemblyInfoInputs.cache
+D:\Projects\SWE-Task\SWE-Task.DataAccess\obj\Debug\net10.0\SWE-Task.DataAccess.AssemblyInfo.cs
+D:\Projects\SWE-Task\SWE-Task.DataAccess\obj\Debug\net10.0\SWE-Task.DataAccess.csproj.CoreCompileInputs.cache
+D:\Projects\SWE-Task\SWE-Task.DataAccess\obj\Debug\net10.0\SWE-Task.DataAccess.dll
+D:\Projects\SWE-Task\SWE-Task.DataAccess\obj\Debug\net10.0\refint\SWE-Task.DataAccess.dll
+D:\Projects\SWE-Task\SWE-Task.DataAccess\obj\Debug\net10.0\SWE-Task.DataAccess.pdb
+D:\Projects\SWE-Task\SWE-Task.DataAccess\obj\Debug\net10.0\ref\SWE-Task.DataAccess.dll
+D:\Projects\SWE-Task\SWE-Task.DataAccess\obj\Debug\net10.0\SWE-Task.81C90174.Up2Date
